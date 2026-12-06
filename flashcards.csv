@@ -1,0 +1,9 @@
+﻿Front,Back,Chapter,Category,Difficulty
+What is an Interrupt?,An asynchronous event that temporarily suspends the MCU's main code execution to immediately handle an urgent task.,Chapter 5: Interrupt-Driven Programming,Interrupts,Easy
+What is an ISR (Interrupt Service Routine)?,A specialized small function/handler executed when a specific interrupt event occurs.,Chapter 5: Interrupt-Driven Programming,ISR,Easy
+Polling vs Interrupt Driven,Polling continuously checks sensor status in a loop (wastes CPU cycles). Interrupts let the CPU work on main tasks until hardware signals an event.,Chapter 5: Interrupt-Driven Programming,Concepts,Medium
+What is GIE (Global Interrupt Enable)?,Bit 7 of the INTCON register; acts as the master switch enabling (1) or disabling (0) all unmasked interrupts.,Chapter 5: Interrupt-Driven Programming,Registers,Hard
+What is the Interrupt Vector Table?,A fixed location in program memory containing the addresses of Interrupt Service Routines.,Chapter 5: Interrupt-Driven Programming,Architecture,Hard
+Context Saving during Interrupts,"The MCU automatically pushes the current Program Counter (PC) onto the Stack before jumping to the ISR, restoring it upon RETFIE.",Chapter 5: Interrupt-Driven Programming,Hardware,Hard
+PIC16F877A Interrupt Sources,"External INT pin (RB0), Timer0/1/2 overflow, RB Port change, EEPROM write, ADC complete, USART transmit/receive.",Chapter 5: Interrupt-Driven Programming,Sources,Medium
+What does RETFIE instruction do?,Return from Interrupt: Restores Program Counter from stack and re-enables global interrupts.,Chapter 5: Interrupt-Driven Programming,Assembly,Medium
